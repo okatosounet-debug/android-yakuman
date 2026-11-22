@@ -1,0 +1,18 @@
+{
+  "name": "アンドロイドは電子役満の夢を見るのか",
+  "short_name": "電子役満",
+  "description": "雨の多層都市。すべてが麻雀で決まる街を舞台にした、サイバーパンク麻雀RPG。",
+  "lang": "ja",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "portrait",
+  "background_color": "#05030a",
+  "theme_color": "#05030a",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
