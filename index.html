@@ -872,7 +872,8 @@ canvas.t-glass{width:100%;height:100%;display:block}
 
 /* 軽量化：周りが変わっても描き直さないよう、重い部分を別の層に分ける */
 #game .epic,#game #apic{will-change:transform;contain:strict}
-#game .table,#game #myriver,#game #hand,#game .ehead,#game .srow,#game #btns{contain:layout paint}
+#game .table,#game #myriver{contain:layout paint}
+#game #hand,#game .ehead,#game .srow,#game #btns{contain:layout}
 #game .tile .face img{image-rendering:auto}
 .rv .row.open:empty{display:none}
 /* 局の終わりに開く手牌：捨て牌の下に別の行で、小さめに */
